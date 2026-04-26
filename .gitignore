@@ -1,0 +1,13 @@
+# 민감정보
+.env
+
+# 작업 프로젝트 (clone된 외부 repo들)
+projects/
+
+# 메모리 (로컬 세션 기록)
+memory/
+
+# 로그
+*.log
+logs/
+*.swp
